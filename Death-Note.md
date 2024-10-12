@@ -7,8 +7,14 @@
 
 # Personnage secondaire 
 
-classement:
-* _Ryuk_ :1st_place_medal: 
-* _L_ :2nd_place_medal:
-* _Misa Amane_ :3rd_place_medal: 
+Classement:
+* _Light Yagami_ 👹 : 
+> Les humains finissent toujours par mourir un jour… Et rien ne les attend après la mort.
+* _Ryuk_ :1st_place_medal: :
+> « Quand tu mourras, ce sera moi qui écrirai ton nom dans mon carnet de la mort. »
+* _L (L Lawliet)_ :2nd_place_medal: :
+> "Kira est puéril et il déteste perdre... Je suis aussi puéril et je déteste perdre. C'est comme ça que je le sais."
+* _Misa Amane_ :3rd_place_medal: :
+> "A moins que quelqu'un ne fasse le premier pas, rien ne se passera." 
 
+Scène iconique de l'anime: https://www.youtube.com/watch?v=MxsETnCD43c
