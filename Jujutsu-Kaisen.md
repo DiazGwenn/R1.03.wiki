@@ -8,7 +8,7 @@
 
 '''Jujutsu Kaisen''', ce passe dans un monde où les exorcistes exitent. Yuji Itadori est forcé a le rejoindre après avoir manger une relique de classe S. Après avoir était emmené dans l'ecole d'exorciste car il est devenu un danger pour la population, le personnage ''le plus beau de l'anime'' Gojo Satoru, le sauve pour q'il ne fasse executer par les vieux. 
 
-# Citation
+# Citations
 
 L'histoire d'un point de vue global commence grâce au grand père (Wasuke Itadori) de Yuji Itadori:
 
