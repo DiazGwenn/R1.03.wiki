@@ -17,6 +17,7 @@ L'histoire d'un point de vue global commence grâce au grand père (Wasuke Itado
 
 Une autre connue de l'année dernière avec le personnage Satoru Gojo:
 * "Non, je gagnerais."
+
 [[https://i.pinimg.com/originals/40/6d/cc/406dcc113cd2be2346ad67e8396be332.png|thumb|]]
 
 Yuji Itadori après avoir subi la perte de son mentor et de son amie (à cause de Mahito):
