@@ -18,3 +18,7 @@ Classement:
 > "A moins que quelqu'un ne fasse le premier pas, rien ne se passera." 
 
 Scène iconique de l'anime: https://www.youtube.com/watch?v=MxsETnCD43c
+
+# Morale
+
+**Death Note** est une oeuvre qui nous montre un <u>oxymores</u>, car essayer de rendre le monde meilleur et tuant les méchants fait de nous un méchant car on fait du mal a une personne serte qui a commis un délie donc cela fini de nous aussi un méchant.
