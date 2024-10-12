@@ -1,5 +1,5 @@
-<! page 2 en collaboration avec Samuel Celestine qui fait la page 1
-# Death Note
+<!-- page 2 en collaboration avec Samuel Celestine qui fait la page 1 -->
+
 ![](https://media.ouest-france.fr/v1/pictures/MjAyMDExOWU3MjRiYTZiZDQ1MzVmZDgxNzVlYWZkOTk0MTVmNzQ?width=1260&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e9e5b307ba4e39af6fc98d60fc1aa7377dd49f7a3bdd11c7d4b41570341fdd48)
 
 # Résumé
