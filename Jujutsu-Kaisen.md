@@ -1,4 +1,3 @@
-<!page 2 en collaboration avec Samuel Celestine qui fait la page 1
 
 [[https://i.pinimg.com/originals/12/76/fd/1276fdc5d78b6d7a2698cd23d77beee6.jpg|border|image de Jujutsu Kaisen]]
 
